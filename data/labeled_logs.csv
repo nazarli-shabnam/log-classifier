@@ -1,0 +1,93 @@
+message,category
+"Authentication failed for user admin: invalid password",auth
+"Permission denied: user does not have access to resource",auth
+"Token expired or invalid; please re-authenticate",auth
+"SSH login failed for user root from 10.0.0.1",auth
+"401 Unauthorized - missing or invalid API key",auth
+"Access denied: insufficient privileges for this operation",auth
+"Login attempt failed - account locked after 5 failures",auth
+"OAuth token validation failed: signature mismatch",auth
+"Connection timeout after 30 seconds",timeout
+"Read timeout waiting for response from upstream",timeout
+"Request timed out after 5000ms",timeout
+"Operation timed out: could not connect to database",timeout
+"Timeout while waiting for lock after 10s",timeout
+"Socket timeout: no data received in 60s",timeout
+"Gateway timeout 504 - upstream server did not respond",timeout
+"Connection timed out to host redis.example.com",timeout
+"Missing required environment variable: DATABASE_URL",config
+"Invalid configuration: port must be between 1 and 65535",config
+"Configuration error: unknown key 'timeout_sec' in config file",config
+"Failed to load config from /etc/app/settings.yaml: file not found",config
+"Invalid value for LOG_LEVEL: expected one of DEBUG INFO WARN ERROR",config
+"Database connection string malformed: missing host",config
+"Environment prod not found in deployment config",config
+"Config validation failed: API_ENDPOINT must be a valid URL",config
+"NullPointerException at com.app.Service.handleRequest",bug
+"AssertionError: expected status 200 got 500",bug
+"Internal server error: unhandled exception in worker",bug
+"IndexError: list index out of range in parse_response",bug
+"Fatal error: division by zero in metrics aggregation",bug
+"RuntimeError: connection pool exhausted - possible leak",bug
+"Segmentation fault in native library",bug
+"panic: runtime error: invalid memory address",bug
+"Connection refused to postgresql://db:5432",dependency
+"Service unavailable: payment-gateway returned 503",dependency
+"Upstream server 10.0.1.5 returned 502 Bad Gateway",dependency
+"Failed to connect to redis: no route to host",dependency
+"Downstream service auth-service not responding",dependency
+"Database connection failed: too many connections",dependency
+"Could not resolve host: api.third-party.com",dependency
+"Connection to Kafka broker failed: broker not available",dependency
+"Rate limit exceeded: 429 Too Many Requests",rate-limit
+"Quota exceeded for API key; retry after 3600s",rate-limit
+"Throttling: maximum 100 requests per minute",rate-limit
+"429 - You have exceeded the rate limit for this endpoint",rate-limit
+"Rate limit hit for user 12345; back off 60s",rate-limit
+"Too many login attempts; try again in 15 minutes",rate-limit
+"API quota exceeded; upgrade plan or wait until reset",rate-limit
+"Request throttled: slow down and retry with Retry-After",rate-limit
+"Authentication failed: invalid credentials",auth
+"User not authorized to perform this action",auth
+"Session expired; please log in again",auth
+"Certificate verification failed: self-signed certificate",auth
+"LDAP bind failed: invalid DN or password",auth
+"JWT signature verification failed",auth
+"Timeout connecting to LDAP server",timeout
+"Query execution timeout after 30s",timeout
+"Health check timeout: service did not respond in 5s",timeout
+"Timeout waiting for async job completion",timeout
+"Config file /etc/app/config.json not found",config
+"Invalid JSON in configuration at line 12",config
+"Duplicate key 'server.port' in configuration",config
+"Feature flag 'new_checkout' not defined",config
+"TypeError: cannot concatenate str and int",bug
+"OutOfMemoryError: Java heap space",bug
+"Unhandled rejection in promise chain",bug
+"Stack overflow in recursive function",bug
+"DNS resolution failed for cache.redis.internal",dependency
+"Circuit breaker open for service orders-api",dependency
+"gRPC call failed: UNAVAILABLE",dependency
+"Elasticsearch cluster unreachable",dependency
+"Client exceeded rate limit; Retry-After: 120",rate-limit
+"Throttled by upstream: 429",rate-limit
+"Rate limit exceeded for IP 192.168.1.1",rate-limit
+"Authentication required",auth
+"Invalid API key or token",auth
+"Access token has expired",auth
+"Permission denied when writing to /var/log/app.log",auth
+"Connection to 10.0.0.2:8080 timed out",timeout
+"Async task timeout after 300 seconds",timeout
+"Timeout: failed to receive response in 10s",timeout
+"Bad config: SSL certificate path is empty",config
+"Configuration parse error: invalid YAML syntax",config
+"Required config key 'secret_key' is missing",config
+"Assertion failed: response should not be null",bug
+"Internal error: unexpected state in state machine",bug
+"Fatal: unreachable code executed",bug
+"Connection to mongodb://localhost:27017 refused",dependency
+"Service discovery failed: no instances for orders-service",dependency
+"HTTP 503 Service Unavailable from auth-provider",dependency
+"Rate limit: 100 requests per hour exceeded",rate-limit
+"429 Too Many Requests - rate limit exceeded",rate-limit
+"Back off; rate limit will reset at 14:00 UTC",rate-limit
